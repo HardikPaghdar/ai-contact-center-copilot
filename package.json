@@ -1,0 +1,15 @@
+{
+  "name": "ai-contact-center-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent-assist workspace for customer service teams",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
